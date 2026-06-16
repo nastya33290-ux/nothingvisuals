@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "nothingvisuals",
+  "version": "${version}",
+  "name": "NothingVisuals",
+  "description": "Визуальный мод: красивое Main GUI, модули и Fullbright. Открытие на Right Shift.",
+  "authors": [
+    "Nothing.system"
+  ],
+  "contact": {
+    "repo": "https://github.com/pranker/NothingVisuals"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nothingvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "nothing.system.nothingvisuals.NothingVisualsClient",
+      "pro.pulsevisual.PulseVisualClient"
+    ]
+  },
+  "mixins": [
+    "nothingvisuals.mixins.json",
+    "pulsevisual.mixins.json"
+  ],
+  "accessWidener": "nothingvisuals.accesswidener",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

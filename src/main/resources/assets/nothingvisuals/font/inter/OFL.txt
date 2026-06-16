@@ -1,0 +1,8 @@
+Inter font
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This font is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org  (OFL-1.1)
+
+Bundled in NothingVisuals for in-game UI rendering. Inter is used under the
+terms of the OFL-1.1; it is not sold and this notice is retained as required.

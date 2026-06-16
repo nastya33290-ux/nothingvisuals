@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "pro.pulsevisual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "BossBarHudAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

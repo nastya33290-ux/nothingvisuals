@@ -1,0 +1,7 @@
+accessWidener	v2	named
+
+# Кастомные пайплайны.
+accessible	method	net/minecraft/client/gl/RenderPipelines	register	(Lcom/mojang/blaze3d/pipeline/RenderPipeline;)Lcom/mojang/blaze3d/pipeline/RenderPipeline;
+
+# Чтобы watermark знал о боссбарах и уезжал под них.
+accessible	field	net/minecraft/client/gui/hud/BossBarHud	bossBars	Ljava/util/Map;
