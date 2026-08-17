@@ -1,1 +1,2 @@
-nothing visual bla bla by pr4nker
+Nothing visual, old project.
+full ai generated, opengl render
